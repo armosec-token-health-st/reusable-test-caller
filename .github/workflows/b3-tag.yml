@@ -1,0 +1,7 @@
+name: b3-tag
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: armosec-token-health-st/reusable-test-shared/.github/workflows/versioned.yml@v1.0.0
+    secrets: inherit

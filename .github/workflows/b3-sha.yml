@@ -1,0 +1,7 @@
+name: b3-sha
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: armosec-token-health-st/reusable-test-shared/.github/workflows/versioned.yml@b5736ca169915b3d1494b83074428f9a21dcfdf0
+    secrets: inherit

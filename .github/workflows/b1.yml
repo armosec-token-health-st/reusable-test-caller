@@ -1,0 +1,7 @@
+name: b1
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: armosec-token-health-st/reusable-test-shared/.github/workflows/called.yml@main
+    secrets: inherit

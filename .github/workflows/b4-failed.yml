@@ -1,0 +1,7 @@
+name: b4-failed
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: armosec-token-health-st/reusable-test-shared/.github/workflows/failing.yml@main
+    secrets: inherit
